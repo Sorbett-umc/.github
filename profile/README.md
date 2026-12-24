@@ -1,10 +1,12 @@
 <div align="center">
 
-# 🍧 Sorbett
+<img src="https://raw.githubusercontent.com/Sorbett-umc/.github/main/profile/banner.png" alt="Sorbett - A taste of what's next." width="100%">
 
-### A taste of what's next.
+<br><br>
 
 **출시 전 신메뉴, 시장성을 먼저 확인하세요.**
+
+### A taste of what's next.
 
 </div>
 
@@ -20,7 +22,7 @@ Sorbett은 사장님이 신메뉴를 출시하기 전에 시장 반응을 확인
 | 🍽️ 메뉴 정보만 넣고 간편하게 등록 | 🗳️ 2~3분이면 끝나는 블라인드 예측 |
 | 📊 출시 · 가격 판단을 돕는 리포트 | 🎁 성실하게 참여하면 포인트 적립 |
 
-### Team
+### Menber of Team Sorbett
 
 | 역할 | 이름 |
 |---|---|
