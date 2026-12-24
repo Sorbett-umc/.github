@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sorbett-umc/.github/main/profile/banner.png" alt="Sorbett - A taste of what's next." width="100%">
+<img src="https://raw.githubusercontent.com/Sorbett-umc/.github/main/profile/banner.png?v=2" alt="Sorbett - A taste of what's next." width="100%">
 
 <br><br>
 
 **출시 전 신메뉴, 시장성을 먼저 확인하세요.**
-
-### A taste of what's next.
 
 </div>
 
